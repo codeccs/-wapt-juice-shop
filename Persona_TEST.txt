@@ -1,0 +1,11 @@
+Identidad de prueba para registros en el laboratorio (NO es una persona real).
+Úsala solo para crear cuentas de prueba en Juice Shop.
+
+Nombre:     Test Labuser
+Email base: test-a@lab.local / test-b@lab.local
+Password:   Passw0rd!A / Passw0rd!B
+Teléfono:   +00 000 000 000
+Dirección:  1 Lab Street, Testville, 00000
+Tarjeta:    usar los datos de tarjeta de prueba que genere la propia app
+
+No introducir aquí ni en la app datos personales reales (míos o de terceros).

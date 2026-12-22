@@ -1,0 +1,7 @@
+ANTES   id=40 email=test-d-1797970514@lab.local role=customer
+PRECIO  {"membershipCost":49}
+CONTROL paymentMode=wallet (saldo 0) -> {"status":"error","error":"Insuffienct funds in Wallet"}
+ATAQUE  paymentMode=ninguno          -> {"status":"success"}
+DESPUES id=40 email=test-d-1797970514@lab.local role=deluxe
+NUEVO LOGIN id=40 email=test-d-1797970514@lab.local role=deluxe
+RETO Deluxe Fraud: RESUELTO

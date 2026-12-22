@@ -1,0 +1,6 @@
+CONTROL sin token      -> 401
+CONTROL firma alterada -> 401
+ATAQUE  alg none       -> 200  (id=1 email=jwtn3d@juice-sh.op role=admin)
+CONTROL pedidos de todos, cliente A        -> 403
+IMPACTO pedidos de todos, rol forjado      -> 200
+RETO Unsigned JWT: RESUELTO

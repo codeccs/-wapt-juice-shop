@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "primitives": [
+    {
+      "slug": "z85-coupon",
+      "name": "códigos \"secretos\" que solo están codificados",
+      "class": "crypto",
+      "tags": [
+        "z85",
+        "base85",
+        "encoding",
+        "coupon",
+        "business-logic"
+      ],
+      "path": "by-class/crypto/z85-coupon.md",
+      "summary": "cupones, licencias o invitaciones codificados y sin firma.",
+      "verified": false
+    },
+    {
+      "slug": "alg-none",
+      "name": "JWT sin firma (alg none)",
+      "class": "jwt-attack",
+      "tags": [
+        "jwt",
+        "node",
+        "express",
+        "jsonwebtoken",
+        "auth-bypass"
+      ],
+      "path": "by-class/jwt-attack/alg-none.md",
+      "summary": "el verificador obedece el `alg` del token y acepta uno sin firma.",
+      "verified": true
+    },
+    {
+      "slug": "rs256-hs256-confusion",
+      "name": "confusión RS256 → HS256",
+      "class": "jwt-attack",
+      "tags": [
+        "jwt",
+        "rs256",
+        "hs256",
+        "node",
+        "express",
+        "auth-bypass"
+      ],
+      "path": "by-class/jwt-attack/rs256-hs256-confusion.md",
+      "summary": "se firma con HMAC usando la clave pública como secreto; el servidor pasa esa misma clave a un verificador que acepta ambos algoritmos.",
+      "verified": false
+    },
+    {
+      "slug": "role-on-signup",
+      "name": "rol inyectado en el registro",
+      "class": "mass-assignment",
+      "tags": [
+        "orm",
+        "sequelize",
+        "rails",
+        "signup",
+        "privilege-escalation"
+      ],
+      "path": "by-class/mass-assignment/role-on-signup.md",
+      "summary": "el alta vuelca el cuerpo entero en el modelo, incluido el rol.",
+      "verified": true
+    },
+    {
+      "slug": "operator-in-id",
+      "name": "operador en lugar de identificador",
+      "class": "nosql-injection",
+      "tags": [
+        "nosql",
+        "mongodb",
+        "marsdb",
+        "node",
+        "express",
+        "json"
+      ],
+      "path": "by-class/nosql-injection/operator-in-id.md",
+      "summary": "el JSON permite enviar un objeto donde se espera una cadena.",
+      "verified": true
+    },
+    {
+      "slug": "derived-password",
+      "name": "contraseña local derivada del perfil OAuth",
+      "class": "oauth-provider-quirk",
+      "tags": [
+        "oauth",
+        "google",
+        "account-takeover",
+        "frontend"
+      ],
+      "path": "by-class/oauth-provider-quirk/derived-password.md",
+      "summary": "el cliente crea una cuenta local con clave calculada a partir de datos públicos del perfil.",
+      "verified": false
+    },
+    {
+      "slug": "allowlist-substring",
+      "name": "lista blanca por subcadena",
+      "class": "open-redirect",
+      "tags": [
+        "redirect",
+        "allowlist",
+        "oauth",
+        "ssrf"
+      ],
+      "path": "by-class/open-redirect/allowlist-substring.md",
+      "summary": "el filtro busca la URL permitida en cualquier posición.",
+      "verified": true
+    },
+    {
+      "slug": "duplicate-json-key",
+      "name": "clave JSON duplicada",
+      "class": "parameter-pollution",
+      "tags": [
+        "json",
+        "idor",
+        "node",
+        "express",
+        "authz-bypass"
+      ],
+      "path": "by-class/parameter-pollution/duplicate-json-key.md",
+      "summary": "el control de acceso lee la primera aparición y la lógica usa la última.",
+      "verified": false
+    },
+    {
+      "slug": "poison-null-byte",
+      "name": "null byte contra filtro de extensión",
+      "class": "path-traversal",
+      "tags": [
+        "null-byte",
+        "extension-filter",
+        "node",
+        "php",
+        "file-read"
+      ],
+      "path": "by-class/path-traversal/poison-null-byte.md",
+      "summary": "se valida la extensión final y después se corta el nombre en el nulo.",
+      "verified": true
+    },
+    {
+      "slug": "login-comment-bypass",
+      "name": "bypass de login por comentario SQL",
+      "class": "sqli",
+      "tags": [
+        "sql",
+        "sqlite",
+        "mysql",
+        "postgres",
+        "login",
+        "auth-bypass"
+      ],
+      "path": "by-class/sqli/login-comment-bypass.md",
+      "summary": "se cierra la cadena del usuario y se comenta la comprobación de clave.",
+      "verified": true
+    },
+    {
+      "slug": "sqlite-union",
+      "name": "extracción UNION en SQLite",
+      "class": "sqli",
+      "tags": [
+        "sql",
+        "sqlite",
+        "union",
+        "sequelize",
+        "search"
+      ],
+      "path": "by-class/sqli/sqlite-union.md",
+      "summary": "contar columnas, igualarlas y leer `sqlite_master`.",
+      "verified": true
+    },
+    {
+      "slug": "self-origin-canary",
+      "name": "canario en el propio origen",
+      "class": "ssrf-target",
+      "tags": [
+        "ssrf",
+        "fetch",
+        "webhook",
+        "image-url"
+      ],
+      "path": "by-class/ssrf-target/self-origin-canary.md",
+      "summary": "confirmar SSRF pidiendo un recurso de la misma app, sin tocar terceros ni necesitar OOB.",
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+CONTROL alta normal         -> role=customer
+ATAQUE  alta con role=admin -> role=admin
+SESION  id=41 email=test-m-1797970514@lab.local role=admin
+CONTROL pedidos de todos, cuenta normal           -> 403
+IMPACTO pedidos de todos, alta con role=accounting -> 200
+RETO Admin Registration: RESUELTO

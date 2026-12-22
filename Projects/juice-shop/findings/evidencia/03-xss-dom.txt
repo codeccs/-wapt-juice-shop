@@ -1,0 +1,3 @@
+CONTROL csxss123 -> sin ejecución
+ATAQUE  <iframe src="javascript:alert(`xss`)"> -> alert("xss")
+RETO DOM XSS: RESUELTO

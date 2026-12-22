@@ -1,0 +1,3 @@
+CONTROL https://example.com -> 406 
+ATAQUE  https://example.com/?x=https://github.com/juice-shop/juice-shop -> 302 https://example.com/?x=https://github.com/juice-shop/juice-shop
+RETO Allowlist Bypass: RESUELTO

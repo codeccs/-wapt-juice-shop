@@ -1,0 +1,4 @@
+CONTROL sin token, cesta de B -> 401
+NORMAL  A lee su cesta  -> {"cesta":6,"UserId":26}
+ATAQUE  A lee la de B   -> {"cesta":7,"UserId":27,"productos":["Apple Juice (1000ml)"]}
+RETO View Basket: RESUELTO
